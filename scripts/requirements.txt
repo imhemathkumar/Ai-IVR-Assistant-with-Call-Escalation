@@ -1,0 +1,18 @@
+flask>=3.0
+flask-cors>=4.0
+scikit-learn>=1.4.0
+numpy>=1.26.4
+scipy>=1.11
+pandas>=1.5,<2.2.3
+nltk>=3.9
+kagglehub>=0.2
+joblib>=1.3
+requests>=2.32
+argostranslate>=1.9
+deep-translator>=1.11.4
+googletrans==4.0.0rc1
+mtranslate>=1.8
+libretranslatepy>=2.1.1
+# gTTS dependencies for server-side speech synthesis
+gTTS>=2.5.1
+openai>=1.0.0
